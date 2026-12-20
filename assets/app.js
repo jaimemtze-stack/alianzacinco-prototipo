@@ -181,6 +181,7 @@
       opcionesPrecio($("[name=precio]", f), estado.op, estado.precio);
       $("[name=rec]", f).value = estado.rec;
 
+      if ($("#fecha-copia") && C.fechaCopia) $("#fecha-copia").textContent = C.fechaCopia;
       let mapa, capa;
       function pintar() {
         const lista = P.filter((p) => {
