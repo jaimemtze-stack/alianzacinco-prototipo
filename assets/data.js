@@ -1,6 +1,6 @@
 /*
  * Datos del PROTOTIPO, generados automáticamente.
- * Propiedades: copia de las publicadas en la página pública de EasyBroker de Alianza (20 de diciembre de 2026).
+ * Propiedades: copia de las publicadas en la página pública de EasyBroker de Alianza (24 de diciembre de 2026).
  * En la versión final se leen solas de EasyBroker cada día.
  * La agrupación de colonias en zonas y las destacadas son PROVISIONALES: las confirma Alianza.
  */
@@ -10,7 +10,7 @@ window.CONFIG = {
   whatsappVisible: "81 3432 8189",
   telefonoVisible: "(52) 81 1579 9003",
   lema: "Tu inversión, mi compromiso",
-  fechaCopia: "20 de diciembre de 2026",
+  fechaCopia: "24 de diciembre de 2026",
 };
 window.ZONAS = [
  {
